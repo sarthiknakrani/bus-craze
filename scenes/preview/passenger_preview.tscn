@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/characters/passenger_preview.gd" id="1_jd2xr"]
+[ext_resource type="PackedScene" path="res://scenes/characters/passenger_3d.tscn" id="2_7fpvo"]
+[ext_resource type="Script" path="res://scenes/characters/passenger_3d.gd" id="3_ey8an"]
+
+[sub_resource type="Environment" id="Environment_4bvco"]
+background_mode = 1
+background_color = Color(0.93333334, 0.9490196, 0.96862745, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 0.55
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xa7iv"]
+albedo_color = Color(0.8666667, 0.8980392, 0.92941177, 1)
+roughness = 0.4
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_a1vw8"]
+size = Vector2(10, 10)
+
+[node name="PassengerPreview" type="Node3D" unique_id=337404055]
+script = ExtResource("1_jd2xr")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=386164464]
+environment = SubResource("Environment_4bvco")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=332295920]
+transform = Transform3D(0.81915206, -0.38379756, 0.42625037, 0, 0.7431448, 0.6691306, -0.57357645, -0.5481197, 0.6087486, 0, 0, 0)
+light_color = Color(1, 0.98, 0.95, 1)
+light_energy = 1.1
+shadow_enabled = true
+shadow_bias = 0.02
+
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=1095550656]
+material_override = SubResource("StandardMaterial3D_xa7iv")
+mesh = SubResource("PlaneMesh_a1vw8")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=760968102]
+transform = Transform3D(1, 0, 0, 0, 0.9612617, 0.27563736, 0, -0.27563736, 0.9612617, 0, 2.3, 5.2)
+current = true
+fov = 42.0
+
+[node name="PassengerRed" type="Node3D" parent="." unique_id=1969840070 instance=ExtResource("2_7fpvo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62, 0, 0)
+script = ExtResource("3_ey8an")
+color_id = "red"
+
+[node name="PassengerBlue" type="Node3D" parent="." unique_id=630905339 instance=ExtResource("2_7fpvo")]
+script = ExtResource("3_ey8an")
+color_id = "blue"
+
+[node name="PassengerYellow" type="Node3D" parent="." unique_id=2027087537 instance=ExtResource("2_7fpvo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0, 0)
+script = ExtResource("3_ey8an")
+color_id = "yellow"

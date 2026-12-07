@@ -1,0 +1,55 @@
+name: Tests
+
+# Runs the headless QA suite on every push and pull request.
+#
+# The suite itself lives in tests/ as headless SceneTree scripts and is driven
+# by tests/run_all.sh, which wraps each test in a timeout and treats printed
+# [FAIL] lines as failures.
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  headless-tests:
+    name: Headless test suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Godot 4.7.2
+        id: godot
+        run: |
+          set -euo pipefail
+          version="4.7.2-stable"
+          base="https://github.com/godotengine/godot/releases/download/${version}"
+          curl -fsSL -o godot.zip "${base}/Godot_v${version}_linux.x86_64.zip"
+          unzip -q godot.zip
+          sudo install -m 0755 "Godot_v${version}_linux.x86_64" /usr/local/bin/godot
+          godot --version
+
+      - name: Import project assets
+        run: godot --headless --path . --import
+
+      - name: Run headless test suite
+        env:
+          TEST_LOG_DIR: /tmp/busparty_test_logs
+        run: bash tests/run_all.sh
+
+      - name: Upload test logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-logs
+          path: /tmp/busparty_test_logs
+          if-no-files-found: ignore
+          retention-days: 7

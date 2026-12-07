@@ -1,0 +1,553 @@
+[
+  {
+    "level": 1,
+    "target": 60,
+    "source_count": 60,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 1,
+    "loop_slots": 39,
+    "board": [
+      4,
+      4
+    ],
+    "vehicle_counts": {
+      "10": 6
+    },
+    "vehicle_total": 6,
+    "colors": {
+      "pink": 20,
+      "blue": 20,
+      "green": 20
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 2,
+    "target": 120,
+    "source_count": 120,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 2,
+    "loop_slots": 32,
+    "board": [
+      5,
+      6
+    ],
+    "vehicle_counts": {
+      "10": 12
+    },
+    "vehicle_total": 12,
+    "colors": {
+      "yellow": 30,
+      "brown": 40,
+      "red": 20,
+      "purple": 30
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 3,
+    "target": 120,
+    "source_count": 114,
+    "delta": 6,
+    "source_table": "A",
+    "proxy_prefab": 3,
+    "loop_slots": 36,
+    "board": [
+      6,
+      6
+    ],
+    "vehicle_counts": {
+      "6": 5,
+      "10": 9
+    },
+    "vehicle_total": 14,
+    "colors": {
+      "green": 38,
+      "blue": 32,
+      "pink": 50
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 4,
+    "target": 178,
+    "source_count": 167,
+    "delta": 11,
+    "source_table": "A",
+    "proxy_prefab": 4,
+    "loop_slots": 35,
+    "board": [
+      7,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 13,
+      "10": 10
+    },
+    "vehicle_total": 23,
+    "colors": {
+      "purple": 48,
+      "cyan": 28,
+      "red": 32,
+      "green": 28,
+      "orange": 42
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 5,
+    "target": 220,
+    "source_count": 178,
+    "delta": 42,
+    "source_table": "A",
+    "proxy_prefab": 5,
+    "loop_slots": 31,
+    "board": [
+      7,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 5,
+      "10": 19
+    },
+    "vehicle_total": 24,
+    "colors": {
+      "green": 62,
+      "yellow": 26,
+      "red": 56,
+      "brown": 40,
+      "orange": 36
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 6,
+    "target": 200,
+    "source_count": 192,
+    "delta": 8,
+    "source_table": "A",
+    "proxy_prefab": 6,
+    "loop_slots": 31,
+    "board": [
+      7,
+      8
+    ],
+    "vehicle_counts": {
+      "4": 3,
+      "10": 17,
+      "6": 3
+    },
+    "vehicle_total": 23,
+    "colors": {
+      "blue": 34,
+      "green": 22,
+      "pink": 26,
+      "yellow": 40,
+      "purple": 34,
+      "orange": 20,
+      "cyan": 24
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 7,
+    "target": 276,
+    "source_count": 276,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 7,
+    "loop_slots": 27,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "4": 4,
+      "6": 5,
+      "10": 23
+    },
+    "vehicle_total": 32,
+    "colors": {
+      "orange": 64,
+      "yellow": 18,
+      "purple": 44,
+      "pink": 78,
+      "brown": 12,
+      "cyan": 50,
+      "green": 10
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 8,
+    "target": 174,
+    "source_count": 170,
+    "delta": 4,
+    "source_table": "A",
+    "proxy_prefab": 8,
+    "loop_slots": 52,
+    "board": [
+      7,
+      6
+    ],
+    "vehicle_counts": {
+      "4": 1,
+      "10": 14,
+      "6": 5
+    },
+    "vehicle_total": 20,
+    "colors": {
+      "red": 34,
+      "brown": 12,
+      "green": 26,
+      "blue": 30,
+      "orange": 16,
+      "pink": 26,
+      "purple": 30
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 9,
+    "target": 252,
+    "source_count": 252,
+    "delta": 0,
+    "source_table": "B",
+    "proxy_prefab": 9,
+    "loop_slots": 42,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "4": 3,
+      "10": 18,
+      "6": 10
+    },
+    "vehicle_total": 31,
+    "colors": {
+      "purple": 34,
+      "cyan": 36,
+      "brown": 28,
+      "pink": 20,
+      "green": 24,
+      "red": 34,
+      "blue": 28,
+      "yellow": 20,
+      "orange": 28
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 10,
+    "target": 220,
+    "source_count": 220,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 10,
+    "loop_slots": 38,
+    "board": [
+      7,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 5,
+      "10": 19
+    },
+    "vehicle_total": 24,
+    "colors": {
+      "red": 82,
+      "pink": 42,
+      "yellow": 46,
+      "green": 50
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 11,
+    "target": 264,
+    "source_count": 264,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 11,
+    "loop_slots": 45,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 11,
+      "10": 19,
+      "4": 2
+    },
+    "vehicle_total": 32,
+    "colors": {
+      "purple": 42,
+      "orange": 66,
+      "yellow": 12,
+      "red": 48,
+      "green": 28,
+      "pink": 50,
+      "cyan": 18
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 12,
+    "target": 262,
+    "source_count": 274,
+    "delta": -12,
+    "source_table": "A",
+    "proxy_prefab": 12,
+    "loop_slots": 39,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "4": 4,
+      "10": 24,
+      "6": 1
+    },
+    "vehicle_total": 29,
+    "colors": {
+      "cyan": 14,
+      "red": 56,
+      "pink": 84,
+      "blue": 44,
+      "green": 64
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 13,
+    "target": 226,
+    "source_count": 226,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 13,
+    "loop_slots": 60,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 8,
+      "4": 2,
+      "10": 17
+    },
+    "vehicle_total": 27,
+    "colors": {
+      "red": 26,
+      "green": 34,
+      "blue": 24,
+      "pink": 68,
+      "purple": 42,
+      "yellow": 32
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 14,
+    "target": 218,
+    "source_count": 244,
+    "delta": -26,
+    "source_table": "A",
+    "proxy_prefab": 14,
+    "loop_slots": 34,
+    "board": [
+      7,
+      8
+    ],
+    "vehicle_counts": {
+      "10": 19,
+      "6": 4,
+      "4": 1
+    },
+    "vehicle_total": 24,
+    "colors": {
+      "brown": 20,
+      "red": 36,
+      "pink": 28,
+      "orange": 50,
+      "purple": 30,
+      "cyan": 14,
+      "yellow": 20,
+      "green": 20
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 15,
+    "target": 404,
+    "source_count": 404,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 15,
+    "loop_slots": 58,
+    "board": [
+      10,
+      10
+    ],
+    "vehicle_counts": {
+      "10": 36,
+      "6": 6,
+      "4": 2
+    },
+    "vehicle_total": 44,
+    "colors": {
+      "yellow": 40,
+      "pink": 82,
+      "green": 62,
+      "brown": 36,
+      "purple": 66,
+      "blue": 54,
+      "red": 44,
+      "cyan": 20
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 16,
+    "target": 232,
+    "source_count": 232,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 16,
+    "loop_slots": 44,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 3,
+      "10": 21,
+      "4": 1
+    },
+    "vehicle_total": 25,
+    "colors": {
+      "blue": 62,
+      "pink": 40,
+      "brown": 54,
+      "purple": 40,
+      "yellow": 36
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 17,
+    "target": 288,
+    "source_count": 248,
+    "delta": 40,
+    "source_table": "A",
+    "proxy_prefab": 17,
+    "loop_slots": 35,
+    "board": [
+      9,
+      8
+    ],
+    "vehicle_counts": {
+      "10": 21,
+      "6": 13
+    },
+    "vehicle_total": 34,
+    "colors": {
+      "orange": 60,
+      "pink": 38,
+      "red": 48,
+      "cyan": 56,
+      "brown": 38,
+      "yellow": 48
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 18,
+    "target": 306,
+    "source_count": 308,
+    "delta": -2,
+    "source_table": "A",
+    "proxy_prefab": 18,
+    "loop_slots": 46,
+    "board": [
+      9,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 7,
+      "10": 26,
+      "4": 1
+    },
+    "vehicle_total": 34,
+    "colors": {
+      "green": 58,
+      "blue": 46,
+      "purple": 50,
+      "red": 10,
+      "pink": 38,
+      "cyan": 44,
+      "yellow": 60
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 19,
+    "target": 262,
+    "source_count": 308,
+    "delta": -46,
+    "source_table": "A",
+    "proxy_prefab": 19,
+    "loop_slots": 33,
+    "board": [
+      8,
+      8
+    ],
+    "vehicle_counts": {
+      "6": 8,
+      "4": 1,
+      "10": 21
+    },
+    "vehicle_total": 30,
+    "colors": {
+      "red": 36,
+      "purple": 46,
+      "brown": 34,
+      "pink": 26,
+      "blue": 28,
+      "yellow": 32,
+      "orange": 60
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  },
+  {
+    "level": 20,
+    "target": 392,
+    "source_count": 392,
+    "delta": 0,
+    "source_table": "A",
+    "proxy_prefab": 20,
+    "loop_slots": 33,
+    "board": [
+      10,
+      10
+    ],
+    "vehicle_counts": {
+      "6": 7,
+      "10": 35
+    },
+    "vehicle_total": 42,
+    "colors": {
+      "yellow": 66,
+      "blue": 116,
+      "green": 50,
+      "orange": 20,
+      "pink": 22,
+      "purple": 56,
+      "red": 46,
+      "cyan": 16
+    },
+    "source_order_policy": "left then right; even seat-balance tail reconciliation; runtime feeder split is reconstructed"
+  }
+]

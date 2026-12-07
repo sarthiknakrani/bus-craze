@@ -1,0 +1,261 @@
+[
+  {
+    "filename": "00_background_clean.png",
+    "width": 941,
+    "height": 1670,
+    "source": "separately generated clean background",
+    "alpha": false
+  },
+  {
+    "filename": "01_logo.png",
+    "width": 346,
+    "height": 195,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "02_bus_with_passengers_and_driver.png",
+    "width": 539,
+    "height": 481,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "03_gazebo.png",
+    "width": 234,
+    "height": 219,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "04_snack_stall_with_balloons.png",
+    "width": 220,
+    "height": 178,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "05_house_a.png",
+    "width": 157,
+    "height": 130,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "06_house_b.png",
+    "width": 130,
+    "height": 117,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "07_house_c.png",
+    "width": 135,
+    "height": 109,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "08_lighthouse_island.png",
+    "width": 208,
+    "height": 171,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "09_sailboat_a.png",
+    "width": 123,
+    "height": 139,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "10_sailboat_b.png",
+    "width": 90,
+    "height": 111,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "11_bench.png",
+    "width": 139,
+    "height": 100,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "12_street_lamp.png",
+    "width": 59,
+    "height": 131,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "13_tree_large.png",
+    "width": 152,
+    "height": 144,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "14_tree_small_and_bush.png",
+    "width": 119,
+    "height": 116,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "15_rock_set.png",
+    "width": 186,
+    "height": 122,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "16_cloud_set.png",
+    "width": 191,
+    "height": 108,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "17_lantern_set.png",
+    "width": 154,
+    "height": 123,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "18_flower_bushes.png",
+    "width": 237,
+    "height": 107,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "19_road_curve.png",
+    "width": 256,
+    "height": 142,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "20_sea_surface.png",
+    "width": 250,
+    "height": 106,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "21_railing_lanterns.png",
+    "width": 284,
+    "height": 98,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "22_foreground_flowers.png",
+    "width": 293,
+    "height": 197,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "23_loading_text.png",
+    "width": 304,
+    "height": 49,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "24_loading_bar_empty.png",
+    "width": 376,
+    "height": 54,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "25_loading_bar_partial.png",
+    "width": 377,
+    "height": 57,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "26_loading_bar_full.png",
+    "width": 376,
+    "height": 54,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "27_loading_bar_fill.png",
+    "width": 339,
+    "height": 32,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "28_driver.png",
+    "width": 110,
+    "height": 123,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "29_passenger_yellow.png",
+    "width": 104,
+    "height": 108,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "30_passenger_hat.png",
+    "width": 108,
+    "height": 96,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "31_passenger_green.png",
+    "width": 103,
+    "height": 116,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "32_passenger_glasses.png",
+    "width": 86,
+    "height": 105,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "33_passenger_purple.png",
+    "width": 103,
+    "height": 130,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "34_passenger_blonde.png",
+    "width": 98,
+    "height": 107,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "35_passenger_blue.png",
+    "width": 93,
+    "height": 108,
+    "source": "generated asset sheet",
+    "alpha": true
+  },
+  {
+    "filename": "36_passenger_red.png",
+    "width": 88,
+    "height": 93,
+    "source": "generated asset sheet",
+    "alpha": true
+  }
+]

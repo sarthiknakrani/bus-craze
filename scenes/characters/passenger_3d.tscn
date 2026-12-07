@@ -1,0 +1,277 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/characters/passenger_3d.gd" id="1_b834i"]
+[ext_resource type="Material" path="res://materials/passenger_red.tres" id="2_715yk"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_sld3b"]
+radius = 0.27
+height = 0.54
+radial_segments = 24
+rings = 14
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_gwehm"]
+radius = 0.2
+height = 0.55
+radial_segments = 18
+rings = 4
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_b2xfe"]
+radius = 0.065
+height = 0.32
+radial_segments = 14
+rings = 4
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_gsy8j"]
+radius = 0.075
+height = 0.28
+radial_segments = 14
+rings = 4
+
+[sub_resource type="Animation" id="Animation_582s3"]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.22, 0.1), Vector3(0, 0.08, 0.22), Vector3(0, 0, 0.28)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visual:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.31415927, 0, 0), Vector3(0.13962634, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Visual/LeftLegPivot:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.4886922, 0, 0), Vector3(0.20943952, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Visual/RightLegPivot:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.38397244, 0, 0), Vector3(-0.17453292, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Visual/LeftArmPivot:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.5235988, 0, 0.17453292), Vector3(0.2617994, 0, 0.08726646), Vector3(0, 0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Visual/RightArmPivot:rotation")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.5235988, 0, -0.17453292), Vector3(0.2617994, 0, -0.08726646), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1ipyc"]
+length = 1.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.015, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visual:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(1.015, 1.025, 1.015), Vector3(1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Visual/LeftArmPivot:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.034906585, 0, 0.034906585), Vector3(-0.034906585, 0, 0.061086524), Vector3(0.034906585, 0, 0.034906585)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Visual/RightArmPivot:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.034906585, 0, -0.034906585), Vector3(-0.034906585, 0, -0.061086524), Vector3(0.034906585, 0, -0.034906585)]
+}
+
+[sub_resource type="Animation" id="Animation_eae16"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.045, 0), Vector3(0, 0, 0), Vector3(0, 0.045, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visual/LeftLegPivot:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.55850536, 0, 0), Vector3(0, 0, 0), Vector3(-0.55850536, 0, 0), Vector3(0, 0, 0), Vector3(0.55850536, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Visual/RightLegPivot:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.55850536, 0, 0), Vector3(0, 0, 0), Vector3(0.55850536, 0, 0), Vector3(0, 0, 0), Vector3(-0.55850536, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Visual/LeftArmPivot:rotation")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.4537856, 0, 0), Vector3(0, 0, 0), Vector3(0.4537856, 0, 0), Vector3(0, 0, 0), Vector3(-0.4537856, 0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Visual/RightArmPivot:rotation")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.4537856, 0, 0), Vector3(0, 0, 0), Vector3(-0.4537856, 0, 0), Vector3(0, 0, 0), Vector3(0.4537856, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0b3lh"]
+_data = {
+&"Board": SubResource("Animation_582s3"),
+&"Idle": SubResource("Animation_1ipyc"),
+&"Run": SubResource("Animation_eae16")
+}
+
+[node name="Passenger3D" type="Node3D" unique_id=1969840070]
+script = ExtResource("1_b834i")
+color_id = "red"
+
+[node name="Visual" type="Node3D" parent="." unique_id=219778365]
+
+[node name="Head" type="MeshInstance3D" parent="Visual" unique_id=572023123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+material_override = ExtResource("2_715yk")
+mesh = SubResource("SphereMesh_sld3b")
+
+[node name="Body" type="MeshInstance3D" parent="Visual" unique_id=778143322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51, 0)
+material_override = ExtResource("2_715yk")
+mesh = SubResource("CapsuleMesh_gwehm")
+
+[node name="LeftArmPivot" type="Node3D" parent="Visual" unique_id=1994012953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24, 0.67, 0)
+
+[node name="LeftArm" type="MeshInstance3D" parent="Visual/LeftArmPivot" unique_id=2032606709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+material_override = ExtResource("2_715yk")
+mesh = SubResource("CapsuleMesh_b2xfe")
+
+[node name="RightArmPivot" type="Node3D" parent="Visual" unique_id=669232926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 0.67, 0)
+
+[node name="RightArm" type="MeshInstance3D" parent="Visual/RightArmPivot" unique_id=1124088998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+material_override = ExtResource("2_715yk")
+mesh = SubResource("CapsuleMesh_b2xfe")
+
+[node name="LeftLegPivot" type="Node3D" parent="Visual" unique_id=2117005188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.29, 0)
+
+[node name="LeftLeg" type="MeshInstance3D" parent="Visual/LeftLegPivot" unique_id=677592649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0)
+material_override = ExtResource("2_715yk")
+mesh = SubResource("CapsuleMesh_gsy8j")
+
+[node name="RightLegPivot" type="Node3D" parent="Visual" unique_id=1630568602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, 0.29, 0)
+
+[node name="RightLeg" type="MeshInstance3D" parent="Visual/RightLegPivot" unique_id=625326995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0)
+material_override = ExtResource("2_715yk")
+mesh = SubResource("CapsuleMesh_gsy8j")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=125937802]
+libraries/ = SubResource("AnimationLibrary_0b3lh")

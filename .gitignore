@@ -1,0 +1,55 @@
+# Godot 4+ specific ignores
+.godot/
+build/
+*.translation
+*.pot
+*.po
+
+# export_presets.cfg is deliberately NOT ignored: it is the build configuration
+# for all four export targets and the deploy pipeline needs it. The release
+# keystore password is not stored here - scripts/deploy_android.sh injects it
+# from BUSPARTY_RELEASE_PASSWORD at export time.
+
+# OS specific
+.DS_Store
+*.DS_Store
+Thumbs.db
+.user_save.cfg
+*.pem
+serve_iphone.py
+
+# Scratch / exploration directory (each file already has Godot-side .gdignore)
+scratch/
+
+# Unrelated photo-retouching workspace that lives alongside the project
+.railwork/
+
+# QA capture artefacts written to the repo root by the screenshot workflow
+# (godot_ai / scripts/capture_qa_visuals.gd) - disposable, never committed.
+emulator_*.png
+live_*.png
+qa_*.png
+frame_*.png
+final_*.png
+raw_3d_*.png
+scratch_media_*.png
+scratch_board_*.png
+blueprint_*.png
+emergency_*.png
+restored_*.png
+clean_*.png
+/*_1080x1920.png
+/*_720x1280.png
+/*_810x1746.png
+level*_*.png
+crop_*.png
+composite.png
+ui_sheet_transparent.png
+
+# Godot editor auto-backup directories (timestamped, regenerated per session)
+.godot_backup*/
+
+# Python bytecode
+__pycache__/
+*.pyc
+

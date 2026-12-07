@@ -1,0 +1,375 @@
+[gd_resource type="Resource" script_class="CarJamLevelData" format=3]
+[ext_resource type="Script" path="res://data/passenger_group_data.gd" id="1"]
+[ext_resource type="Script" path="res://data/level_data.gd" id="2"]
+[ext_resource type="Script" path="res://data/vehicle_data.gd" id="3"]
+
+[sub_resource type="Resource" id="g0"]
+script = ExtResource("1")
+group_id = 0
+color_id = "green"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g1"]
+script = ExtResource("1")
+group_id = 1
+color_id = "blue"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g2"]
+script = ExtResource("1")
+group_id = 2
+color_id = "pink"
+initial_count = 20
+remaining_count = 20
+
+[sub_resource type="Resource" id="g3"]
+script = ExtResource("1")
+group_id = 3
+color_id = "green"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="g4"]
+script = ExtResource("1")
+group_id = 4
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g5"]
+script = ExtResource("1")
+group_id = 5
+color_id = "blue"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g6"]
+script = ExtResource("1")
+group_id = 6
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g7"]
+script = ExtResource("1")
+group_id = 7
+color_id = "green"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g8"]
+script = ExtResource("1")
+group_id = 8
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g9"]
+script = ExtResource("1")
+group_id = 9
+color_id = "green"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g10"]
+script = ExtResource("1")
+group_id = 10
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g11"]
+script = ExtResource("1")
+group_id = 11
+color_id = "green"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="g12"]
+script = ExtResource("1")
+group_id = 12
+color_id = "pink"
+initial_count = 20
+remaining_count = 20
+
+[sub_resource type="Resource" id="g13"]
+script = ExtResource("1")
+group_id = 13
+color_id = "blue"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g14"]
+script = ExtResource("1")
+group_id = 14
+color_id = "green"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g15"]
+script = ExtResource("1")
+group_id = 15
+color_id = "blue"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g16"]
+script = ExtResource("1")
+group_id = 16
+color_id = "pink"
+initial_count = 40
+remaining_count = 40
+
+[sub_resource type="Resource" id="g17"]
+script = ExtResource("1")
+group_id = 17
+color_id = "green"
+initial_count = 40
+remaining_count = 40
+
+[sub_resource type="Resource" id="g18"]
+script = ExtResource("1")
+group_id = 18
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g19"]
+script = ExtResource("1")
+group_id = 19
+color_id = "blue"
+initial_count = 40
+remaining_count = 40
+
+[sub_resource type="Resource" id="g20"]
+script = ExtResource("1")
+group_id = 20
+color_id = "green"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g21"]
+script = ExtResource("1")
+group_id = 21
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g22"]
+script = ExtResource("1")
+group_id = 22
+color_id = "blue"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g23"]
+script = ExtResource("1")
+group_id = 23
+color_id = "pink"
+initial_count = 16
+remaining_count = 16
+
+[sub_resource type="Resource" id="g24"]
+script = ExtResource("1")
+group_id = 24
+color_id = "green"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="g25"]
+script = ExtResource("1")
+group_id = 25
+color_id = "blue"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="g26"]
+script = ExtResource("1")
+group_id = 26
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="v0"]
+script = ExtResource("3")
+id = 1
+code = "rea_3_1"
+anchor = Vector2i(2, 2)
+initial_anchor = Vector2i(2, 2)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "green"
+capacity = 24
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v1"]
+script = ExtResource("3")
+id = 2
+code = "rea_3_2"
+anchor = Vector2i(2, 3)
+initial_anchor = Vector2i(2, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "blue"
+capacity = 24
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v2"]
+script = ExtResource("3")
+id = 3
+code = "rea_3_3"
+anchor = Vector2i(1, 0)
+initial_anchor = Vector2i(1, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+color_id = "pink"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v3"]
+script = ExtResource("3")
+id = 4
+code = "rea_3_4"
+anchor = Vector2i(0, 0)
+initial_anchor = Vector2i(0, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 0
+color_id = "green"
+capacity = 24
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v4"]
+script = ExtResource("3")
+id = 5
+code = "rea_3_5"
+anchor = Vector2i(2, 0)
+initial_anchor = Vector2i(2, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 0
+color_id = "blue"
+capacity = 24
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v5"]
+script = ExtResource("3")
+id = 6
+code = "rea_3_6"
+anchor = Vector2i(3, 0)
+initial_anchor = Vector2i(3, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+color_id = "pink"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v6"]
+script = ExtResource("3")
+id = 7
+code = "rea_3_7"
+anchor = Vector2i(0, 3)
+initial_anchor = Vector2i(0, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "green"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v7"]
+script = ExtResource("3")
+id = 8
+code = "rea_3_8"
+anchor = Vector2i(1, 4)
+initial_anchor = Vector2i(1, 4)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "pink"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v8"]
+script = ExtResource("3")
+id = 9
+code = "rea_3_9"
+anchor = Vector2i(4, 2)
+initial_anchor = Vector2i(4, 2)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "blue"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v9"]
+script = ExtResource("3")
+id = 10
+code = "rea_3_10"
+anchor = Vector2i(4, 3)
+initial_anchor = Vector2i(4, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "pink"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v10"]
+script = ExtResource("3")
+id = 11
+code = "rea_3_11"
+anchor = Vector2i(3, 4)
+initial_anchor = Vector2i(3, 4)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "green"
+capacity = 24
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v11"]
+script = ExtResource("3")
+id = 12
+code = "rea_3_12"
+anchor = Vector2i(4, 0)
+initial_anchor = Vector2i(4, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 0
+color_id = "green"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v12"]
+script = ExtResource("3")
+id = 13
+code = "rea_3_13"
+anchor = Vector2i(0, 2)
+initial_anchor = Vector2i(0, 2)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "blue"
+capacity = 40
+vehicle_type = "bus"
+
+[sub_resource type="Resource" id="v13"]
+script = ExtResource("3")
+id = 14
+code = "rea_3_14"
+anchor = Vector2i(5, 0)
+initial_anchor = Vector2i(5, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 0
+color_id = "pink"
+capacity = 40
+vehicle_type = "bus"
+
+[resource]
+script = ExtResource("2")
+level_id = 3
+title = "Level 3"
+board_size = Vector2i(6, 5)
+parking_slots_count = 8
+unlocked_slot_ids = Array[int]([1, 2, 3, 4])
+plus_slot_ids = Array[int]([5, 6, 7])
+ideal_moves = 14
+oval_capacity = 144
+rea_reconstructed = true
+vehicles = Array[ExtResource("3")]([SubResource("v0"), SubResource("v1"), SubResource("v2"), SubResource("v3"), SubResource("v4"), SubResource("v5"), SubResource("v6"), SubResource("v7"), SubResource("v8"), SubResource("v9"), SubResource("v10"), SubResource("v11"), SubResource("v12"), SubResource("v13")])
+passenger_groups = Array[ExtResource("1")]([SubResource("g0"), SubResource("g1"), SubResource("g2"), SubResource("g3"), SubResource("g4"), SubResource("g5"), SubResource("g6"), SubResource("g7"), SubResource("g8"), SubResource("g9"), SubResource("g10"), SubResource("g11"), SubResource("g12"), SubResource("g13"), SubResource("g14"), SubResource("g15"), SubResource("g16"), SubResource("g17"), SubResource("g18"), SubResource("g19"), SubResource("g20"), SubResource("g21"), SubResource("g22"), SubResource("g23"), SubResource("g24"), SubResource("g25"), SubResource("g26")])

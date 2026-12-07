@@ -1,0 +1,808 @@
+[gd_resource type="Resource" script_class="CarJamLevelData" format=3]
+
+[ext_resource type="Script" path="res://data/passenger_group_data.gd" id="1_jc0gp"]
+[ext_resource type="Script" path="res://data/level_data.gd" id="2_gri32"]
+[ext_resource type="Script" path="res://data/vehicle_data.gd" id="3_i1ad7"]
+
+[sub_resource type="Resource" id="Resource_5uij8"]
+script = ExtResource("1_jc0gp")
+color_id = "brown"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_xm723"]
+script = ExtResource("1_jc0gp")
+group_id = 1
+color_id = "brown"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_g785c"]
+script = ExtResource("1_jc0gp")
+group_id = 2
+color_id = "brown"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_s18hu"]
+script = ExtResource("1_jc0gp")
+group_id = 3
+color_id = "brown"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_i7er5"]
+script = ExtResource("1_jc0gp")
+group_id = 4
+color_id = "brown"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_gjkce"]
+script = ExtResource("1_jc0gp")
+group_id = 5
+color_id = "cyan"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_1tsid"]
+script = ExtResource("1_jc0gp")
+group_id = 6
+color_id = "cyan"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_6oe4n"]
+script = ExtResource("1_jc0gp")
+group_id = 7
+color_id = "cyan"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_t38hn"]
+script = ExtResource("1_jc0gp")
+group_id = 8
+color_id = "cyan"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_6slll"]
+script = ExtResource("1_jc0gp")
+group_id = 9
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_551d7"]
+script = ExtResource("1_jc0gp")
+group_id = 10
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_8hdrf"]
+script = ExtResource("1_jc0gp")
+group_id = 11
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_x1rbv"]
+script = ExtResource("1_jc0gp")
+group_id = 12
+color_id = "pink"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_pwsqo"]
+script = ExtResource("1_jc0gp")
+group_id = 13
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_eepgs"]
+script = ExtResource("1_jc0gp")
+group_id = 14
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_4avwu"]
+script = ExtResource("1_jc0gp")
+group_id = 15
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_sbila"]
+script = ExtResource("1_jc0gp")
+group_id = 16
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_c0sxd"]
+script = ExtResource("1_jc0gp")
+group_id = 17
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_qm7vs"]
+script = ExtResource("1_jc0gp")
+group_id = 18
+color_id = "pink"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_sbkbg"]
+script = ExtResource("1_jc0gp")
+group_id = 19
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_v7uev"]
+script = ExtResource("1_jc0gp")
+group_id = 20
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_ehcjp"]
+script = ExtResource("1_jc0gp")
+group_id = 21
+color_id = "brown"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_fbwgy"]
+script = ExtResource("1_jc0gp")
+group_id = 22
+color_id = "brown"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_hpkno"]
+script = ExtResource("1_jc0gp")
+group_id = 23
+color_id = "brown"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_p1itt"]
+script = ExtResource("1_jc0gp")
+group_id = 24
+color_id = "brown"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_weiug"]
+script = ExtResource("1_jc0gp")
+group_id = 25
+color_id = "orange"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_deuxy"]
+script = ExtResource("1_jc0gp")
+group_id = 26
+color_id = "orange"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_bm38a"]
+script = ExtResource("1_jc0gp")
+group_id = 27
+color_id = "orange"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_qhkdp"]
+script = ExtResource("1_jc0gp")
+group_id = 28
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_og806"]
+script = ExtResource("1_jc0gp")
+group_id = 29
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_8vpu1"]
+script = ExtResource("1_jc0gp")
+group_id = 30
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_7mi1u"]
+script = ExtResource("1_jc0gp")
+group_id = 31
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_sd32y"]
+script = ExtResource("1_jc0gp")
+group_id = 32
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_7o7pa"]
+script = ExtResource("1_jc0gp")
+group_id = 33
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_td4wk"]
+script = ExtResource("1_jc0gp")
+group_id = 34
+color_id = "orange"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_aocvl"]
+script = ExtResource("1_jc0gp")
+group_id = 35
+color_id = "orange"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_a1ty1"]
+script = ExtResource("1_jc0gp")
+group_id = 36
+color_id = "orange"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_wvr3n"]
+script = ExtResource("1_jc0gp")
+group_id = 37
+color_id = "orange"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_erjk0"]
+script = ExtResource("1_jc0gp")
+group_id = 38
+color_id = "orange"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_5qr2h"]
+script = ExtResource("1_jc0gp")
+group_id = 39
+color_id = "orange"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_5d4n3"]
+script = ExtResource("1_jc0gp")
+group_id = 40
+color_id = "purple"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_5dmng"]
+script = ExtResource("1_jc0gp")
+group_id = 41
+color_id = "purple"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_vpwlr"]
+script = ExtResource("1_jc0gp")
+group_id = 42
+color_id = "purple"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_vm55h"]
+script = ExtResource("1_jc0gp")
+group_id = 43
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_fhi4n"]
+script = ExtResource("1_jc0gp")
+group_id = 44
+color_id = "purple"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_eeh23"]
+script = ExtResource("1_jc0gp")
+group_id = 45
+color_id = "cyan"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_fxm8f"]
+script = ExtResource("1_jc0gp")
+group_id = 46
+color_id = "cyan"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_u8brb"]
+script = ExtResource("1_jc0gp")
+group_id = 47
+color_id = "cyan"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_v4vua"]
+script = ExtResource("1_jc0gp")
+group_id = 48
+color_id = "cyan"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_lj8nj"]
+script = ExtResource("1_jc0gp")
+group_id = 49
+color_id = "green"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_mmxn4"]
+script = ExtResource("1_jc0gp")
+group_id = 50
+color_id = "green"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_yi7pq"]
+script = ExtResource("1_jc0gp")
+group_id = 51
+color_id = "green"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_rrcwd"]
+script = ExtResource("1_jc0gp")
+group_id = 52
+color_id = "green"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_f8gic"]
+script = ExtResource("1_jc0gp")
+group_id = 53
+color_id = "green"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_hqax5"]
+script = ExtResource("1_jc0gp")
+group_id = 54
+color_id = "pink"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_pshkr"]
+script = ExtResource("1_jc0gp")
+group_id = 55
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_b156y"]
+script = ExtResource("1_jc0gp")
+group_id = 56
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_coewf"]
+script = ExtResource("1_jc0gp")
+group_id = 57
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_8f4i1"]
+script = ExtResource("1_jc0gp")
+group_id = 58
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_byo13"]
+script = ExtResource("1_jc0gp")
+group_id = 59
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_sr218"]
+script = ExtResource("1_jc0gp")
+group_id = 60
+color_id = "purple"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_wilc4"]
+script = ExtResource("1_jc0gp")
+group_id = 61
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_xsa2n"]
+script = ExtResource("1_jc0gp")
+group_id = 62
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_sc1i2"]
+script = ExtResource("1_jc0gp")
+group_id = 63
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_a5yrd"]
+script = ExtResource("1_jc0gp")
+group_id = 64
+color_id = "purple"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_2ai54"]
+script = ExtResource("1_jc0gp")
+group_id = 65
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_6aw8f"]
+script = ExtResource("1_jc0gp")
+group_id = 66
+color_id = "brown"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_asxmi"]
+script = ExtResource("1_jc0gp")
+group_id = 67
+color_id = "brown"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_br0bp"]
+script = ExtResource("1_jc0gp")
+group_id = 68
+color_id = "brown"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_cn7ax"]
+script = ExtResource("1_jc0gp")
+group_id = 69
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_n4s5k"]
+script = ExtResource("1_jc0gp")
+group_id = 70
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_iy3wh"]
+script = ExtResource("1_jc0gp")
+group_id = 71
+color_id = "pink"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_ps64g"]
+script = ExtResource("1_jc0gp")
+group_id = 72
+color_id = "pink"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_cj3qy"]
+script = ExtResource("1_jc0gp")
+group_id = 73
+color_id = "brown"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_geafp"]
+script = ExtResource("1_jc0gp")
+group_id = 74
+color_id = "brown"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_r2mt7"]
+script = ExtResource("1_jc0gp")
+group_id = 75
+color_id = "brown"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_ld6gm"]
+script = ExtResource("1_jc0gp")
+group_id = 76
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_5cg67"]
+script = ExtResource("1_jc0gp")
+group_id = 77
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_hc5wy"]
+script = ExtResource("1_jc0gp")
+group_id = 78
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_n8adi"]
+script = ExtResource("1_jc0gp")
+group_id = 79
+color_id = "purple"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_kescf"]
+script = ExtResource("1_jc0gp")
+group_id = 80
+color_id = "purple"
+initial_count = 4
+remaining_count = 4
+
+[sub_resource type="Resource" id="Resource_w83tm"]
+script = ExtResource("1_jc0gp")
+group_id = 81
+color_id = "purple"
+initial_count = 8
+remaining_count = 8
+
+[sub_resource type="Resource" id="Resource_cmldl"]
+script = ExtResource("1_jc0gp")
+group_id = 82
+color_id = "purple"
+initial_count = 12
+remaining_count = 12
+
+[sub_resource type="Resource" id="Resource_d7af2"]
+script = ExtResource("3_i1ad7")
+id = 1
+code = "proc_122_1"
+anchor = Vector2i(2, 1)
+initial_anchor = Vector2i(2, 1)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+capacity = 16
+vehicle_type = "car"
+
+[sub_resource type="Resource" id="Resource_bkel8"]
+script = ExtResource("3_i1ad7")
+id = 2
+code = "proc_122_2"
+anchor = Vector2i(6, 3)
+initial_anchor = Vector2i(6, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "brown"
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_6ycvq"]
+script = ExtResource("3_i1ad7")
+id = 3
+code = "proc_122_3"
+anchor = Vector2i(7, 1)
+initial_anchor = Vector2i(7, 1)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "green"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_2a6a2"]
+script = ExtResource("3_i1ad7")
+id = 4
+code = "proc_122_4"
+anchor = Vector2i(0, 7)
+initial_anchor = Vector2i(0, 7)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "cyan"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_73vjj"]
+script = ExtResource("3_i1ad7")
+id = 5
+code = "proc_122_5"
+anchor = Vector2i(4, 3)
+initial_anchor = Vector2i(4, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "orange"
+capacity = 16
+vehicle_type = "car"
+
+[sub_resource type="Resource" id="Resource_ihrec"]
+script = ExtResource("3_i1ad7")
+id = 6
+code = "proc_122_6"
+anchor = Vector2i(2, 4)
+initial_anchor = Vector2i(2, 4)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+color_id = "pink"
+capacity = 16
+vehicle_type = "car"
+
+[sub_resource type="Resource" id="Resource_6rn02"]
+script = ExtResource("3_i1ad7")
+id = 7
+code = "proc_122_7"
+anchor = Vector2i(7, 5)
+initial_anchor = Vector2i(7, 5)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+color_id = "purple"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_a5h1l"]
+script = ExtResource("3_i1ad7")
+id = 8
+code = "proc_122_8"
+anchor = Vector2i(8, 6)
+initial_anchor = Vector2i(8, 6)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+color_id = "brown"
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_5fa6p"]
+script = ExtResource("3_i1ad7")
+id = 9
+code = "proc_122_9"
+anchor = Vector2i(2, 2)
+initial_anchor = Vector2i(2, 2)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "brown"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_ody4n"]
+script = ExtResource("3_i1ad7")
+id = 10
+code = "proc_122_10"
+anchor = Vector2i(5, 5)
+initial_anchor = Vector2i(5, 5)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+color_id = "orange"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_dk8jh"]
+script = ExtResource("3_i1ad7")
+id = 11
+code = "proc_122_11"
+anchor = Vector2i(1, 1)
+initial_anchor = Vector2i(1, 1)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+color_id = "pink"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_peemw"]
+script = ExtResource("3_i1ad7")
+id = 12
+code = "proc_122_12"
+anchor = Vector2i(6, 7)
+initial_anchor = Vector2i(6, 7)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "pink"
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_nhiq5"]
+script = ExtResource("3_i1ad7")
+id = 13
+code = "proc_122_13"
+anchor = Vector2i(0, 3)
+initial_anchor = Vector2i(0, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+color_id = "cyan"
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_8y81x"]
+script = ExtResource("3_i1ad7")
+id = 14
+code = "proc_122_14"
+anchor = Vector2i(6, 4)
+initial_anchor = Vector2i(6, 4)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "pink"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_5mvj5"]
+script = ExtResource("3_i1ad7")
+id = 15
+code = "proc_122_15"
+anchor = Vector2i(6, 0)
+initial_anchor = Vector2i(6, 0)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "purple"
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_vu3g8"]
+script = ExtResource("3_i1ad7")
+id = 16
+code = "proc_122_16"
+anchor = Vector2i(3, 4)
+initial_anchor = Vector2i(3, 4)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_1sygn"]
+script = ExtResource("3_i1ad7")
+id = 17
+code = "proc_122_17"
+anchor = Vector2i(1, 3)
+initial_anchor = Vector2i(1, 3)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 2
+color_id = "pink"
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_sd6pc"]
+script = ExtResource("3_i1ad7")
+id = 18
+code = "proc_122_18"
+anchor = Vector2i(3, 6)
+initial_anchor = Vector2i(3, 6)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+capacity = 40
+
+[sub_resource type="Resource" id="Resource_wjoui"]
+script = ExtResource("3_i1ad7")
+id = 19
+code = "proc_122_19"
+anchor = Vector2i(6, 5)
+initial_anchor = Vector2i(6, 5)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(0, 1)])
+direction = 1
+color_id = "brown"
+capacity = 24
+
+[sub_resource type="Resource" id="Resource_icub3"]
+script = ExtResource("3_i1ad7")
+id = 20
+code = "proc_122_20"
+anchor = Vector2i(4, 4)
+initial_anchor = Vector2i(4, 4)
+footprint = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0)])
+direction = 3
+color_id = "purple"
+capacity = 40
+
+[resource]
+script = ExtResource("2_gri32")
+level_id = 122
+title = "Level 122"
+board_size = Vector2i(9, 9)
+parking_slots_count = 8
+unlocked_slot_ids = Array[int]([1, 2, 3, 4])
+ideal_moves = 20
+plus_slot_ids = Array[int]([5, 6, 7])
+oval_capacity = 120
+rea_reconstructed = true
+vehicles = Array[ExtResource("3_i1ad7")]([SubResource("Resource_d7af2"), SubResource("Resource_bkel8"), SubResource("Resource_6ycvq"), SubResource("Resource_2a6a2"), SubResource("Resource_73vjj"), SubResource("Resource_ihrec"), SubResource("Resource_6rn02"), SubResource("Resource_a5h1l"), SubResource("Resource_5fa6p"), SubResource("Resource_ody4n"), SubResource("Resource_dk8jh"), SubResource("Resource_peemw"), SubResource("Resource_nhiq5"), SubResource("Resource_8y81x"), SubResource("Resource_5mvj5"), SubResource("Resource_vu3g8"), SubResource("Resource_1sygn"), SubResource("Resource_sd6pc"), SubResource("Resource_wjoui"), SubResource("Resource_icub3")])
+passenger_groups = Array[ExtResource("1_jc0gp")]([SubResource("Resource_5uij8"), SubResource("Resource_xm723"), SubResource("Resource_g785c"), SubResource("Resource_s18hu"), SubResource("Resource_i7er5"), SubResource("Resource_gjkce"), SubResource("Resource_1tsid"), SubResource("Resource_6oe4n"), SubResource("Resource_t38hn"), SubResource("Resource_6slll"), SubResource("Resource_551d7"), SubResource("Resource_8hdrf"), SubResource("Resource_x1rbv"), SubResource("Resource_pwsqo"), SubResource("Resource_eepgs"), SubResource("Resource_4avwu"), SubResource("Resource_sbila"), SubResource("Resource_c0sxd"), SubResource("Resource_qm7vs"), SubResource("Resource_sbkbg"), SubResource("Resource_v7uev"), SubResource("Resource_ehcjp"), SubResource("Resource_fbwgy"), SubResource("Resource_hpkno"), SubResource("Resource_p1itt"), SubResource("Resource_weiug"), SubResource("Resource_deuxy"), SubResource("Resource_bm38a"), SubResource("Resource_qhkdp"), SubResource("Resource_og806"), SubResource("Resource_8vpu1"), SubResource("Resource_7mi1u"), SubResource("Resource_sd32y"), SubResource("Resource_7o7pa"), SubResource("Resource_td4wk"), SubResource("Resource_aocvl"), SubResource("Resource_a1ty1"), SubResource("Resource_wvr3n"), SubResource("Resource_erjk0"), SubResource("Resource_5qr2h"), SubResource("Resource_5d4n3"), SubResource("Resource_5dmng"), SubResource("Resource_vpwlr"), SubResource("Resource_vm55h"), SubResource("Resource_fhi4n"), SubResource("Resource_eeh23"), SubResource("Resource_fxm8f"), SubResource("Resource_u8brb"), SubResource("Resource_v4vua"), SubResource("Resource_lj8nj"), SubResource("Resource_mmxn4"), SubResource("Resource_yi7pq"), SubResource("Resource_rrcwd"), SubResource("Resource_f8gic"), SubResource("Resource_hqax5"), SubResource("Resource_pshkr"), SubResource("Resource_b156y"), SubResource("Resource_coewf"), SubResource("Resource_8f4i1"), SubResource("Resource_byo13"), SubResource("Resource_sr218"), SubResource("Resource_wilc4"), SubResource("Resource_xsa2n"), SubResource("Resource_sc1i2"), SubResource("Resource_a5yrd"), SubResource("Resource_2ai54"), SubResource("Resource_6aw8f"), SubResource("Resource_asxmi"), SubResource("Resource_br0bp"), SubResource("Resource_cn7ax"), SubResource("Resource_n4s5k"), SubResource("Resource_iy3wh"), SubResource("Resource_ps64g"), SubResource("Resource_cj3qy"), SubResource("Resource_geafp"), SubResource("Resource_r2mt7"), SubResource("Resource_ld6gm"), SubResource("Resource_5cg67"), SubResource("Resource_hc5wy"), SubResource("Resource_n8adi"), SubResource("Resource_kescf"), SubResource("Resource_w83tm"), SubResource("Resource_cmldl")])
